@@ -6,9 +6,9 @@ Numerical simulation of a superconducting transmon qubit, built up step by step 
 
 | Notebook | Topic |
 |---|---|
-| [`1_transmon_hamiltonian.ipynb`](notebooks/1_transmon_hamiltonian.ipynb) | Charge-basis Hamiltonian, spectrum, charge dispersion, anharmonicity, physical parameters |
-| [`2_microwave_drive.ipynb`](notebooks/2_microwave_drive.ipynb) | Time-dependent driving, Rabi oscillations, amplitude scan, off-resonant drive, leakage |
-| [`3_gaussian_pulse.ipynb`](notebooks/3_gaussian_pulse.ipynb) | Gaussian pulse envelope, pi-pulse calibration, fidelity, rotating-frame phase |
+| `1_transmon_hamiltonian.ipynb` | Charge-basis Hamiltonian, spectrum, charge dispersion, anharmonicity, physical parameters |
+| `2_microwave_drive.ipynb` | Time-dependent driving, Rabi oscillations, amplitude scan, off-resonant drive, leakage |
+| `3_gaussian_pulse.ipynb`| Gaussian pulse envelope, pi-pulse calibration, fidelity, rotating-frame phase |
 | `4_RWA.ipynb` | Rotating wave approximation, drive-phase control of the rotation axis |
 | `5_resonator_coupling.ipynb` | Qubit-resonator coupling, dispersive shift |
 
